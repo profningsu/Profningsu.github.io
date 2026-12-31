@@ -11,13 +11,10 @@ body{margin:0;background:#fff;color:#333;font-family:"Helvetica Neue",Helvetica,
 a{color:#2f6fb2;text-decoration:none}a:hover{text-decoration:underline}
 header.site{border-bottom:1px solid #e6e6e6}
 .site-inner{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.site-title{font-size:17px;letter-spacing:.14em;color:#222;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:16px}.brand img{width:86px;height:88px;object-fit:contain}.site-title{font-size:27px;line-height:1.25;letter-spacing:.04em;color:#1d2a5e;text-transform:uppercase;font-weight:400}
 nav.menu a{color:#555;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-left:26px}
 nav.menu a:first-child{color:#000;border-bottom:2px solid #000;padding-bottom:3px}
-.hero{background:#f4f4f4;text-align:center;padding:56px 20px 48px}
-.hero img.cover{width:229px;height:338px;object-fit:cover;display:block;margin:0 auto 26px}
-.hero h1{margin:0;font-size:40px;font-weight:300;letter-spacing:.06em;color:#222}
-.hero .sub{margin:12px 0 0;color:#666;font-size:16px;letter-spacing:.04em}
+.hero{background:#f7f7f7;padding:44px 20px 40px}.hero-inner{max-width:980px;margin:0 auto}.hero img.cover{width:100%;height:auto;display:block}.hero .welcome{margin:30px 0 0;color:#1d2a5e;font-size:23px;line-height:1.55;text-align:justify}
 main{max-width:980px;margin:0 auto;padding:10px 20px 70px}
 section{padding:44px 0 8px}
 h2.sec{margin:0 0 28px;text-align:center;font-size:30px;font-weight:300;letter-spacing:.22em;text-transform:uppercase;color:#222}
@@ -40,8 +37,7 @@ footer{border-top:1px solid #e6e6e6;color:#999;font-size:12px;text-align:center;
 @media(max-width:700px){
  .site-inner{flex-direction:column;gap:10px;text-align:center}
  nav.menu{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}nav.menu a{margin:0;font-size:12px}
- .hero{padding:38px 16px 34px}.hero h1{font-size:29px}
- .hero img.cover{width:190px;height:280px}
+ .brand{flex-direction:row;text-align:left}.brand img{width:72px;height:74px}.site-title{font-size:21px}.hero{padding:26px 16px 30px}.hero .welcome{font-size:19px;margin-top:22px}
  h2.sec{font-size:23px}
  .members{grid-template-columns:repeat(2,1fr);gap:26px 16px}
  .member img{width:140px;height:137px}
@@ -51,14 +47,13 @@ footer{border-top:1px solid #e6e6e6;color:#999;font-size:12px;text-align:center;
 </head>
 <body>
 <header class="site"><div class="site-inner">
-<div class="site-title">Innovation Intelligence Lab</div>
+<div class="brand"><img src="images/lab/nycu-logo.svg" alt="NYCU emblem"><div class="site-title">Innovation<br>Intelligence<br>Laboratory</div></div>
 <nav class="menu"><a href="#home">Home</a><a href="#research">Research</a><a href="#publication">Publication</a><a href="#member">Member</a><a href="#contact">Contact</a></nav>
 </div></header>
-<div class="hero" id="home">
-<img class="cover" src="images/lab/ning-photo-2020.svg" alt="HSIN-NING SU 蘇信寧">
-<h1>Innovation Intelligence Lab</h1>
-<p class="sub">National Yang Ming Chiao Tung University</p>
-</div>
+<div class="hero" id="home"><div class="hero-inner">
+<img class="cover" src="images/lab/forest-cover.svg" alt="Forest path">
+<p class="welcome">Welcome to NYCU Innovation Intelligence Lab. The goal of the NYCU Innovation Intelligence Lab is to investigate cutting-edge interdisciplinary research in the areas of Sci-Tech and Innovation Management, Big Data, Decision Intelligence. Through the NYCU Innovation Intelligence Lab, faculty and students undertake research to support the needs of society.</p>
+</div></div>
 <main>
 <section id="research"><h2 class="sec">Research</h2><p class="body">Innovation Intelligence Lab aims to investigate 1) interdisciplinary research, 2) evidence-based research, and 3) problem-oriented research, in order to sort out existing socioeconomic problems as well as contribute to policy, management and innovation theories which play an important role in modern society. More particularly, Innovation Intelligence Lab investigates sci-tech policy, innovation management, intellectual property management, patent big data to understand the mechanism of technological innovation and contribute to interdisciplinary technology management and innovation intelligence. The Innovation Intelligence Lab integrates disciplines of management, innovation and intelligence for generating management or innovation implications needed in fostering the formation of a knowledge-based economy.</p><p class="body">In addition to the above missions, Innovation Intelligence Lab also seeks to disseminate innovation research results, promote the formation of an interdisciplinary research community and encourage communication by participating in academic activities, exchanging innovative ideas and establishing an interdisciplinary network, and, more importantly, educating domestic and international students.</p></section>
 <section id="publication"><h2 class="sec">Publication</h2>
